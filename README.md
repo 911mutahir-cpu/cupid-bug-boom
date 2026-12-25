@@ -1,2 +1,7 @@
-# cupid-bug-boom
-Bug Boom, a LÖVE game made with Cupid
+# Bug Boom
+
+[![Bug Boom](https://cupid.hackclub.com/api/games/scdks4p1fk/thumbnail.png?v=6a1b58c5576b)](https://cupid.hackclub.com/play/scdks4p1fk)
+
+**[Play it on Cupid](https://cupid.hackclub.com/play/scdks4p1fk)**
+
+Made with [Cupid](https://cupid.hackclub.com), a Hack Club program, in [LÖVE](https://love2d.org). Cupid updates this repository each time a devlog is posted from the game’s editor, so changes made here on GitHub are replaced by the next one. To write your own README, add a README.md to the game in the editor.
